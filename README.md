@@ -1,3 +1,5 @@
+请移步到https://github.com/Mubai-meng/Storage-redirection-X-Public，使用体验更好
+
 # ReMap
 
 基于 **bind mount + Xposed Hook** 的 Android 存储重定向工具。它把应用对共享存储的访问导向你指定的目录，同时对「不可访问」「只读」路径施加访问保护；规则按应用配置，可导出、导入与随包模板套用。
