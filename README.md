@@ -1,4 +1,5 @@
-请移步到https://github.com/Mubai-meng/Storage-redirection-X-Public，使用体验更好
+请移步到https://github.com/Mubai-meng/Storage-redirection-X-Public
+使用体验更好
 
 # ReMap
 
